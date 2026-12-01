@@ -1,49 +1,16 @@
 [
   {
-    "name": "MacBook Proled XDR 14\"",
-    "description": "Latest release from Apple with M5 Pro chip!",
-    "location": "Apple Stores",
-    "owner": "Cupertino..."
+    "id": "kb-chromium",
+    "name": "Keyboard-chromium",
+    "location": "Room 101",
+    "description": "Wireless keyboard",
+    "owner": "admin@example.com"
   },
   {
-    "name": "MacBook Proled XDR 16\"",
-    "description": "Latest release from Apple with M5 Max chip!",
-    "location": "Apple Stores",
-    "owner": "Cupertino..."
-  },
-  {
-    "name": "dsfs",
-    "location": "dsfds",
-    "description": "sdfsd",
-    "owner": "chloeong@gmail.com",
-    "id": "1793758580057795"
-  },
-  {
-    "name": "dfsfffff",
-    "location": "dsfsd",
-    "description": "fdsf",
-    "owner": "chloe@gmail.com",
-    "id": "1793758760259937"
-  },
-  {
-    "name": "API Test",
-    "location": "Loc",
-    "description": "Desc",
-    "owner": "api@test.com",
-    "id": "1795484380295656"
-  },
-  {
-    "name": "API Test",
-    "location": "Loc",
-    "description": "Desc",
-    "owner": "api@test.com",
-    "id": "1795484470425397"
-  },
-  {
-    "name": "API Updated",
-    "location": "Loc",
-    "description": "Desc",
-    "owner": "api@test.com",
-    "id": "1795484559788016"
+    "id": "mn-chromium",
+    "name": "Monitor-chromium",
+    "location": "Room 101",
+    "description": "HP Monitor",
+    "owner": "admin@example.com"
   }
 ]
